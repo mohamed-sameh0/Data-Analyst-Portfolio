@@ -21,7 +21,7 @@ This project focuses on analyzing car market data using Microsoft Power BI to id
 The dataset was cleaned and prepared using Power Query before building the dashboard.
 
 ## Dashboard Preview
-Add your dashboard screenshot here.
+![Cars Dashboard](Screenshot%202026-12-11%20165032.png)
 
 ## Key Skills Demonstrated
 - Data Cleaning
