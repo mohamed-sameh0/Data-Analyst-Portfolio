@@ -32,8 +32,15 @@ The dataset was used to analyze Business Class flight performance, revenue, and 
 
 ## Dashboard Preview
 
-![Airplane Dashboard](dashboard-preview.png)
+## Dashboard Preview
 
+<p align="center">
+  <img src="Screenshot 2026-12-17 140339.png" width="300">
+  <img src="Screenshot 2026-12-17 140403.png" width="300">
+  <img src="Screenshot 2026-12-17 140431.png" width="300">
+  <img src="Screenshot 2026-12-17 140453.png" width="300">
+  <img src="Screenshot 2026-12-17 140609.png" width="300">
+</p>
 ## ## Project Files
 
 This project includes the following files:
